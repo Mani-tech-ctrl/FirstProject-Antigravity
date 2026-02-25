@@ -1,73 +1,64 @@
-# React + TypeScript + Vite
+# 🚀 Antigravity AI Chat
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack AI chat application built using **React + Vite**, powered by **InsForge backend** and developed using a **Vibe Coding workflow** (AI-assisted development with Antigravity).
 
-Currently, two official plugins are available:
+This project supports:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Authentication (Email / Google / GitHub)
+- AI chat streaming
+- Conversations + messages persistence
+- File uploads (PDF / Images)
+- Real-time UI updates
+- Database storage
+- GitHub version control
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧠 What is Vibe Coding?
 
-## Expanding the ESLint configuration
+Vibe Coding = building software with the help of AI tools (Antigravity + ChatGPT) where:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- AI generates scaffolding
+- Human debugs and customizes
+- Iterative prompting is used instead of writing everything manually
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Workflow used in this project:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. Describe feature to AI
+2. Generate initial code
+3. Manually fix bugs
+4. Improve UI / logic
+5. Commit to Git
+6. Repeat
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+This repo is the result of that process.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x';
-import reactDom from 'eslint-plugin-react-dom';
+## 🛠 Tech Stack
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-]);
-```
+Frontend:
+- React
+- Vite
+- Tailwind CSS
+
+Backend:
+- InsForge (Auth + Database + Storage + AI Gateway)
+
+AI:
+- OpenAI / Anthropic (via InsForge Model Gateway)
+
+Tools:
+- Node.js
+- Git + GitHub
+- Antigravity Agent
+
+---
+
+## 📦 Project Setup (Local Development)
+
+### 1. Clone repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/FirstProject-Antigravity.git
+cd FirstProject-Antigravity
